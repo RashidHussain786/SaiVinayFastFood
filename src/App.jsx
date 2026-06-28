@@ -20,7 +20,7 @@ function Layout({ children }) {
 
   return (
     <div className="flex flex-col h-screen bg-slate-50 text-slate-900 pb-16 sm:pb-0 sm:flex-row">
-      <main className="flex-1 overflow-y-auto no-scrollbar relative w-full h-full max-w-3xl mx-auto bg-white shadow-xl">
+      <main className="flex-1 overflow-y-auto overflow-x-hidden no-scrollbar relative w-full h-full max-w-3xl mx-auto bg-white shadow-xl">
         {children}
       </main>
 

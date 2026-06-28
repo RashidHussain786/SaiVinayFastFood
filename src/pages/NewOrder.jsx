@@ -92,7 +92,7 @@ export default function NewOrder() {
                 qty > 0 ? 'border-primary bg-red-50 shadow-sm' : 'border-slate-200 bg-white'
               }`}
             >
-              <span className="font-bold text-slate-900 leading-tight flex-1">{item.name}</span>
+              <div className="font-bold text-slate-900 leading-tight flex-1 break-all w-full pr-1">{item.name}</div>
               <div className="font-bold text-primary mt-2 flex items-center justify-between w-full h-8">
                 <span>₹{item.price}</span>
                 {qty > 0 && (
