@@ -1,0 +1,23 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #ef4444; /* red-500 */
+  --color-primary-dark: #dc2626; /* red-600 */
+  --color-background: #f8fafc; /* slate-50 */
+}
+
+@layer base {
+  body {
+    @apply bg-background text-slate-900 antialiased font-sans;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* Hide scrollbar for clean UI but allow scrolling */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
