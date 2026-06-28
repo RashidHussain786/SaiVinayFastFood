@@ -171,11 +171,11 @@ export default function Settings() {
             placeholder="New PIN"
             value={newPin}
             onChange={(e) => setNewPin(e.target.value)}
-            className="flex-1 bg-slate-100 px-4 py-3 rounded-xl border-none outline-none font-bold tracking-widest"
+            className="flex-1 min-w-0 w-full bg-slate-100 px-4 py-3 rounded-xl border-none outline-none font-bold tracking-widest"
           />
           <button 
             onClick={handleChangePin}
-            className="bg-slate-900 text-white px-6 font-bold rounded-xl active:bg-slate-800"
+            className="flex-shrink-0 bg-slate-900 text-white px-6 font-bold rounded-xl active:bg-slate-800"
           >
             Update
           </button>
